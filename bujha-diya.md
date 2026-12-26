@@ -18,11 +18,11 @@ It does not collect personal data from viewers, followers or anyone else. Data i
 - Facebook and Instagram: Facebook **Settings**, then **Business integrations** or **Apps and websites**, then remove **Bujha Diya Poster**
 
 ## Deleting data
-To ask for any data to be deleted, email itzdani4@gmail.com with the subject "Delete my data".
+To ask for any data to be deleted, email itzdani84@gmail.com with the subject "Delete my data".
 
 ## Other policies
 - [Google Privacy Policy](https://policies.google.com/privacy)
 - [YouTube Terms of Service](https://www.youtube.com/t/terms)
 - [Meta Privacy Policy](https://www.facebook.com/privacy/policy/)
 
-Contact: itzdani4@gmail.com
+Contact: itzdani84@gmail.com
